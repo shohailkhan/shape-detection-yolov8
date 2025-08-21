@@ -1,0 +1,17 @@
+# Ignore virtual environment
+shape_env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore model files, datasets, logs
+*.h5
+*.pt
+*.pth
+*.onnx
+/datasets
+/checkpoints
+/logs

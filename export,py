@@ -1,0 +1,16 @@
+from ultralytics import YOLO
+
+def export_model():
+    model = YOLO('runs/detect/shapes_detection4/weights/best.pt')
+    
+    # Export to ONNX
+    model.export(format='onnx')
+    
+    # Export to TensorRT (requires GPU)
+    model.export(format='engine')
+    
+    # Export to TFLite
+    model.export(format='tflite')
+
+if __name__ == '__main__':
+    export_model()
